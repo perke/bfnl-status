@@ -13,7 +13,7 @@
     "time": 1233,
     "timeDay": 1190,
     "timeWeek": 1308,
-    "timeMonth": 1380,
+    "timeMonth": 1390,
     "timeYear": 1301,
     "dailyMinutesDown": {
       "2026-01-16": 152,
@@ -53,21 +53,22 @@
     "url": "https://www.baskerinternational.nl",
     "icon": "https://icons.duckduckgo.com/ip3/www.baskerinternational.nl.ico",
     "slug": "basker-international",
-    "status": "up",
+    "status": "down",
     "uptime": "99.77%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.75%",
-    "time": 633,
-    "timeDay": 456,
-    "timeWeek": 559,
-    "timeMonth": 567,
-    "timeYear": 674,
+    "time": 632,
+    "timeDay": 314,
+    "timeWeek": 511,
+    "timeMonth": 560,
+    "timeYear": 673,
     "dailyMinutesDown": {
       "2026-04-17": 698,
       "2026-04-16": 375,
-      "2026-10-21": 241
+      "2026-10-21": 241,
+      "2026-12-24": 0
     }
   },
   {
@@ -84,7 +85,7 @@
     "time": 604,
     "timeDay": 425,
     "timeWeek": 505,
-    "timeMonth": 508,
+    "timeMonth": 513,
     "timeYear": 622,
     "dailyMinutesDown": {
       "2026-04-17": 698,
@@ -107,7 +108,7 @@
     "time": 761,
     "timeDay": 478,
     "timeWeek": 612,
-    "timeMonth": 661,
+    "timeMonth": 663,
     "timeYear": 722,
     "dailyMinutesDown": {
       "2026-10-22": 423,
